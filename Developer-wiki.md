@@ -1,0 +1,1 @@
+release/0.6.1 branch removed as it corresponds to commit c31a8b4
