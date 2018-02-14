@@ -1,28 +1,64 @@
-## Python Utilities for Cytoscape and Cytoscape.js
+## Contributing
 
-### What is py2cytoscape?
-py2cytoscape is a collection of utilities for using Python with Cytoscape and Cytoscape.js.  This is designed to use with [cy-rest](https://github.com/keiono/cy-rest/wiki) Cytoscape App to control Cytoscape via language-independent RESTful API.
+We are currently actively working on further developing py2cytoscape. If you would like to contribute please open an issue with your intentions so that we can avoid unnecessary overlaps.
 
-This project is still in alpha status and will be updated frequently.
+Additions or changes will only be accepted if documentation is also added to the respective `/docs` folder. Docstrings are also expected for each function. 
 
-### Install
+### Pushing to pypi
 
+Create a with `~/.pypirc` with the following content:
+
+```bash
+[distutils]
+index-servers =
+  pypi
+  pypitest
+
+[pypi]
+repository=https://upload.pypi.org/legacy/
+username=<your username>
+password=<your password>
+
+[pypitest]
+repository=https://testpypi.python.org/pypi
+username=<your username>
+password=<your password>
 ```
-pip install py2cytoscape
+
+Make sure you have updated the version number in `setup.py`. 
+
+Make a [new release](https://github.com/cytoscape/py2cytoscape/releases).
+
+Register and upload to *pypi*:
+
+```bash
+python setup.py register -r pypi
+python setup.py sdist upload -r pypi
 ```
 
-or install from source
+Alternative:
 
+```bash
+python setup.py sdist
+twine upload dist/*
 ```
-python setup.py install
+
+## Documentation with ReadtheDocs
+
+Edit the respective file in the `/docs` folder.
+
+Make sure that for every function there is the
+
+* description of the function and respective arguments
+* description and example of input
+* call
+* description and example of output
+
+To preview your changes offline:
+
+```bash
+cd py2cytoscape
+mkdocs build
+cd site 
+jekyll serve
 ```
-
-### Examples
-Example IPython Notebooks for cy-rest use this package to post [NetworkX](https://networkx.github.io/) graph object to Cytoscape.
-
-* IPython Notebook: [cy-rest examples](https://github.com/idekerlab/cy-rest-python)
-
-### TODO
-* Finalize Cytoscape.js embedded widget for IPython Notebook
-* Support for igraph
-* Support for GraphLab
