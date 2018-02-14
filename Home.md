@@ -1,10 +1,10 @@
-## Contributing
+# Contributing
 
 We are currently actively working on further developing py2cytoscape. If you would like to contribute please open an issue with your intentions so that we can avoid unnecessary overlaps.
 
 Additions or changes will only be accepted if documentation is also added to the respective `/docs` folder. Docstrings are also expected for each function. 
 
-### Pushing to pypi
+## Pushing to pypi
 
 Create a with `~/.pypirc` with the following content:
 
