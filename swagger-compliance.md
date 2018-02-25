@@ -61,35 +61,35 @@
 ||set preferred||
 ||stacked-node-layout||
 ||**-- network --**||
-||add||
-||add edge||
-||add node||
-||clone||
-||connect nodes||
-||create||
-||create attribute||
-||create empty||
-||delete||
-||deselect||
-||destroy||
-||export||
-||get||
-||get attribute||
-||get properties||
-||hide||
-||import file||
-||import url||
-||list||
-||list attributes||
-||list properties||
-||load file||
-||load url||
-||rename||
-||select||
-||set attribute||
-||set current||
-||set properties||
-||show||
+| network.add |add||
+| network.add_edge |add edge||
+| network.add_node |add node||
+| network.clone |clone||
+| network.connect_nodes |connect nodes||
+| network.create |create||
+| network.create_attribute |create attribute||
+| network.create_empty |create empty||
+| network.delete |delete||
+| network.deselect |deselect||
+| network.destroy |destroy||
+| network.export |export||
+| network.get |get||
+| network.get_attribute |get attribute||
+| network.get_properties |get properties||
+| network.hide |hide||
+| network.import_file |import file||
+| network.import_url |import url||
+| network.list |list||
+| network.list_attributes |list attributes||
+| network.list_properties |list properties||
+| network.load_file |load file||
+| network.load_url |load url||
+| network.rename |rename||
+| network.select |select||
+| network.set attribute |set attribute||
+| network.set current |set current||
+| network.set_properties |set properties||
+| network. show |show||
 ||**-- node --**||
 ||create attribute||
 ||get||
