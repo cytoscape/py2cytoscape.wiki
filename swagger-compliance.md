@@ -60,7 +60,7 @@
 ||kamada-kawai||
 ||set preferred||
 ||stacked-node-layout||
-||**-- network --**||
+|**-- cyclient.network --**|**-- network --**||
 | network.add |add||
 | network.add_edge |add edge||
 | network.add_node |add node||
