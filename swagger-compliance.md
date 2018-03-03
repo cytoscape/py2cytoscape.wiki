@@ -16,9 +16,9 @@
 |hide|hide||
 |show|show||
 |version|version||
-||**-- diffusion --**||
-||diffuse||
-||diffuse_advanced||
+|**-- cyclient.diffusion --**|**-- diffusion --**||
+| diffuse |diffuse||
+| diffuse_advanced |diffuse_advanced||
 ||**-- edge --**||
 ||create attribute||
 ||get||
