@@ -89,19 +89,19 @@
 | network.set attribute |set attribute||
 | network.set current |set current||
 | network.set_properties |set properties||
-| network. show |show||
-||**-- node --**||
-||create attribute||
-||get||
-||get attribute||
-||get properties||
-||list||
-||list attributes||
-||list properties||
-||rename||
-||select from file||
-||set attribute||
-||set properties||
+| network.show |show||
+|**-- cyclient.node --**|**-- node --**||
+| network.create_attribute |create attribute||
+| network.get |get||
+| network.get_attribute |get attribute||
+| network.get_properties |get properties||
+| network.list |list||
+| network.list_attributes |list attributes||
+| network.list_properties |list properties||
+| network.rename |rename||
+| network.select_from_file |select from file||
+| network.set_attribute |set attribute||
+| network.set_properties |set properties||
 |**-- cyclient.session --**|**-- session --**||
 |new|new||
 |open|open||
