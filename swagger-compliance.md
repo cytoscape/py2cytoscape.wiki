@@ -40,8 +40,8 @@
 ||remove||
 ||rename||
 ||ungroup||
-||**-- idmapper --**||
-||map column||
+|**-- cyclient.idmapper --**|**-- idmapper --**||
+|map_column|map column||
 ||**-- layout --**||
 ||apply preferred||
 ||attribute-circle||
