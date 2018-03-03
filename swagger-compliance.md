@@ -144,7 +144,7 @@
 ||list||
 ||set current||
 ||update||
-||**-- vizmap --**||
+|**-- cyclient.vizmap --**|**-- vizmap --**||
 | apply |apply||
 | export |export||
 | load_file |load file||
