@@ -61,47 +61,47 @@
 ||set preferred||
 ||stacked-node-layout||
 |**-- cyclient.network --**|**-- network --**||
-| network.add |add||
-| network.add_edge |add edge||
-| network.add_node |add node||
-| network.clone |clone||
-| network.connect_nodes |connect nodes||
-| network.create |create||
-| network.create_attribute |create attribute||
-| network.create_empty |create empty||
-| network.delete |delete||
-| network.deselect |deselect||
-| network.destroy |destroy||
-| network.export |export||
-| network.get |get||
-| network.get_attribute |get attribute||
-| network.get_properties |get properties||
-| network.hide |hide||
-| network.import_file |import file||
-| network.import_url |import url||
-| network.list |list||
-| network.list_attributes |list attributes||
-| network.list_properties |list properties||
-| network.load_file |load file||
-| network.load_url |load url||
-| network.rename |rename||
-| network.select |select||
-| network.set attribute |set attribute||
-| network.set current |set current||
-| network.set_properties |set properties||
-| network.show |show||
+| add |add||
+| add_edge |add edge||
+| add_node |add node||
+| clone |clone||
+| connect_nodes |connect nodes||
+| create |create||
+| create_attribute |create attribute||
+| create_empty |create empty||
+| delete |delete||
+| deselect |deselect||
+| destroy |destroy||
+| export |export||
+| get |get||
+| get_attribute |get attribute||
+| get_properties |get properties||
+| hide |hide||
+| import_file |import file||
+| import_url |import url||
+| list |list||
+| list_attributes |list attributes||
+| list_properties |list properties||
+| load_file |load file||
+| load_url |load url||
+| rename |rename||
+| select |select||
+| set attribute |set attribute||
+| set current |set current||
+| set_properties |set properties||
+| show |show||
 |**-- cyclient.node --**|**-- node --**||
-| network.create_attribute |create attribute||
-| network.get |get||
-| network.get_attribute |get attribute||
-| network.get_properties |get properties||
-| network.list |list||
-| network.list_attributes |list attributes||
-| network.list_properties |list properties||
-| network.rename |rename||
-| network.select_from_file |select from file||
-| network.set_attribute |set attribute||
-| network.set_properties |set properties||
+| create_attribute |create attribute||
+| get |get||
+| get_attribute |get attribute||
+| get_properties |get properties||
+| list |list||
+| list_attributes |list attributes||
+| list_properties |list properties||
+| rename |rename||
+| select_from_file |select from file||
+| set_attribute |set attribute||
+| set_properties |set properties||
 |**-- cyclient.session --**|**-- session --**||
 |new|new||
 |open|open||
@@ -145,6 +145,6 @@
 ||set current||
 ||update||
 ||**-- vizmap --**||
-||apply||
-||export||
-||load file||
+| apply |apply||
+| export |export||
+| load_file |load file||
