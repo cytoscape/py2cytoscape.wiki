@@ -19,27 +19,27 @@
 |**-- cyclient.diffusion --**|**-- diffusion --**||
 | diffuse |diffuse||
 | diffuse_advanced |diffuse_advanced||
-||**-- edge --**||
-||create attribute||
-||get||
-||get attribute||
-||get properties||
-||list||
-||list attributes||
-||list properties||
-||rename||
-||set attribute||
-||set properties||
-||**-- group --**||
-||add||
-||collapse||
-||create||
-||expand||
-||get||
-||list||
-||remove||
-||rename||
-||ungroup||
+|**-- cyclient.edge --**|**-- edge --**||
+|create_attribute|create attribute||
+| get |get||
+|get_attribute|get attribute||
+|get_properties|get properties||
+| list |list||
+|list_attributes|list attributes||
+|list_properties|list properties||
+| rename |rename||
+|set_attribute|set attribute||
+|set_properties|set properties||
+|**-- cyclient.edge --**|**-- group --**||
+| add |add||
+| collapse |collapse||
+| create |create||
+| expand |expand||
+| get |get||
+| list |list||
+| remove |remove||
+| rename |rename||
+| ungroup |ungroup||
 |**-- cyclient.idmapper --**|**-- idmapper --**||
 |map_column|map column||
 ||**-- layout --**||
