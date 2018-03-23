@@ -2,7 +2,7 @@
 |---|---|---|
 |**-- cyclient.command --**|**-- command --**||
 |echo|echo||
-|open dialog|open dialog||
+|open_dialog|open dialog||
 |pause|pause||
 |quit|quit||
 |run|run||
@@ -86,8 +86,8 @@
 | load_url |load url||
 | rename |rename||
 | select |select||
-| set attribute |set attribute||
-| set current |set current||
+| set_attribute |set attribute||
+| set_current |set current||
 | set_properties |set properties||
 | show |show||
 |**-- cyclient.node --**|**-- node --**||
