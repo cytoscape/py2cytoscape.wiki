@@ -42,24 +42,24 @@
 | ungroup |ungroup||
 |**-- cyclient.idmapper --**|**-- idmapper --**||
 |map_column|map column||
-||**-- layout --**||
-||apply preferred||
-||attribute-circle||
-||attributes-layout||
-||circular||
-||copycat||
-||cose||
-||degree-circle||
-||force-directed||
-||force-directed-cl||
-||fruchterman-rheingold||
-||get preferred||
-||grid||
-||hierarchical||
-||isom||
-||kamada-kawai||
-||set preferred||
-||stacked-node-layout||
+|**-- cyclient.layout --**|**-- layout --**||
+|apply_preferred|apply preferred||
+|attribute_circle|attribute-circle||
+|attributes_layout|attributes-layout||
+| circular |circular||
+| copycat |copycat||
+| cose |cose||
+|degree_circle|degree-circle||
+|force_directed|force-directed||
+|force_directed_cl|force-directed-cl||
+|fruchterman_rheingold|fruchterman-rheingold||
+|get_preferred|get preferred||
+| grid |grid||
+| hierarchical |hierarchical||
+| isom |isom||
+|kamada_kawai|kamada-kawai||
+|set_preferred|set preferred||
+|stacked_node_layout|stacked-node-layout||
 |**-- cyclient.network --**|**-- network --**||
 | add |add||
 | add_edge |add edge||
@@ -114,26 +114,26 @@
 ||protein query||
 ||pubmed query||
 ||version||
-||**-- table --**||
-||add row||
-||create column||
-||create table||
-||delete column||
-||delete row||
-||destroy||
-||export||
-||get column||
-||get row||
-||get value||
-||import file||
-||import url||
-||list||
-||list columns||
-||list rows||
-||merge||
-||rename column||
-||set title||
-||set values||
+|**-- cyclient.table --**|**-- table --**||
+|add_row|add row||
+|create_column|create column||
+|create_table|create table||
+|delete_column|delete column||
+|delete_row|delete row||
+| destroy |destroy||
+| export |export||
+|get_column|get column||
+|get_row|get row||
+|get_value|get value||
+|import_file|import file||
+|import_url|import url||
+| list |list||
+|list_columns|list columns||
+|list_rows|list rows||
+| merge |merge||
+|rename_column|rename column||
+|set_title|set title||
+|set_values|set values||
 ||**-- view --**||
 ||create||
 ||destroy||
