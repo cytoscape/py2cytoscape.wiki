@@ -134,16 +134,16 @@
 |rename_column|rename column||
 |set_title|set title||
 |set_values|set values||
-||**-- view --**||
-||create||
-||destroy||
-||export||
-||fit content||
-||fit selected||
-||get current||
-||list||
-||set current||
-||update||
+|**-- cyclient.view --**|**-- view --**||
+| create |create||
+| destroy |destroy||
+| export |export||
+|fit_content|fit content||
+|fit_selected|fit selected||
+|get_current|get current||
+| list |list||
+|set_current|set current||
+| update |update||
 |**-- cyclient.vizmap --**|**-- vizmap --**||
 | apply |apply||
 | export |export||
